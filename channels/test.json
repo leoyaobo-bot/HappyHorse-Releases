@@ -2,17 +2,17 @@
   "manifest" : {
     "channel" : "test",
     "release" : {
-      "build" : 16,
-      "downloadURL" : "https://github.com/leoyaobo-bot/HappyHorse-Releases/releases/download/v0.1.4-test/HappyHorse-0.1.4-build16-arm64.dmg",
-      "minimumBuild" : 15,
+      "build" : 17,
+      "downloadURL" : "https://github.com/leoyaobo-bot/HappyHorse-Releases/releases/download/v0.1.5-test/HappyHorse-0.1.5-macos-arm64.dmg",
+      "minimumBuild" : 17,
       "notes" : {
-        "en" : "Recommended update test",
-        "zh-Hans" : "建议更新测试"
+        "en" : "Required update test",
+        "zh-Hans" : "强制更新测试"
       },
-      "sha256" : "d7a85e45594c64effee9356b6e4ea36e494c2105fe83dfeea0bd21a6a2139ca0",
-      "version" : "0.1.4"
+      "sha256" : "929748bdbf0411b7a7f077944248af760f6398dc9f620dca8ec70be1d5566e8e",
+      "version" : "0.1.5"
     },
     "schema" : 1
   },
-  "signature" : "21EI8bSKgAvJBAAbcoQkzoS9qKzkOrkbgVuri285Bcz7rd82g5Q3UO/Fl3Mfs3GshBYgF7NdOpKKPFnUzcvkCg=="
+  "signature" : "QAqBzOAknkXjdqiyLllQqvy1jMVUmXTg07TcXph9L0ffICW6VcXo6tZbRd64ePfERJkmJfSblwiDajoKG82VBQ=="
 }
