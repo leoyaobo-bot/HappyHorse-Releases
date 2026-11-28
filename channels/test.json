@@ -2,17 +2,17 @@
   "manifest" : {
     "channel" : "test",
     "release" : {
-      "build" : 18,
-      "downloadURL" : "https://github.com/leoyaobo-bot/HappyHorse-Releases/releases/download/v0.1.6-test/HappyHorse-0.1.6-macos-arm64.dmg",
+      "build" : 19,
+      "downloadURL" : "https://github.com/leoyaobo-bot/HappyHorse-Releases/releases/download/v0.1.7-test/HappyHorse-0.1.7-macos-arm64.dmg",
       "minimumBuild" : 18,
       "notes" : {
-        "en" : "Required update test. Happy Horse checks for updates at launch. Use the update icon beside Settings in the menu panel to upgrade. Settings shows the installed version at the bottom. The panel hides its divider when no tools are enabled.",
-        "zh-Hans" : "强制更新测试。快乐马启动后会检查更新。可更新时，点菜单面板「设置」右侧的更新图标即可升级。设置页底部显示当前版本；没有启用的工具时，面板隐藏分割线。"
+        "en" : "Bug fixes.",
+        "zh-Hans" : "修复一些问题。"
       },
-      "sha256" : "62007168cd615cb09ebd2c5acad26eb32f72a3b313ae4136c24d82ca9979aa63",
-      "version" : "0.1.6"
+      "sha256" : "818c6dbd001b98f10deb24001f45e7c2426d791c4dfbda9780714a8c99cfb16d",
+      "version" : "0.1.7"
     },
     "schema" : 1
   },
-  "signature" : "psktTLT1/xfViN4pZYk3/QO/W03gd8In7/bLP8wBZJRyQhjkR1h6o7z4ehKw1ZsJvv3g417sGjEUh1IJyXcVAA=="
+  "signature" : "xAPb2hsCImo7RyivnKn674JQdbEnvFxPiQehJ0SYHu4WzSIq1/3JwCWnOUmEfpHIbE7fiA7acH3jcwbMyNmaBg=="
 }
