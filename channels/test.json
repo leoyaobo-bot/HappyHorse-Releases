@@ -1,0 +1,18 @@
+{
+  "manifest" : {
+    "channel" : "test",
+    "release" : {
+      "build" : 16,
+      "downloadURL" : "https://github.com/leoyaobo-bot/HappyHorse-Releases/releases/download/v0.1.4-test/HappyHorse-0.1.4-build16-arm64.dmg",
+      "minimumBuild" : 15,
+      "notes" : {
+        "en" : "Tests the GitHub update flow. Features match build 15.",
+        "zh-Hans" : "此测试版本用于验证 GitHub 更新流程。功能与构建 15 一致。"
+      },
+      "sha256" : "d7a85e45594c64effee9356b6e4ea36e494c2105fe83dfeea0bd21a6a2139ca0",
+      "version" : "0.1.4"
+    },
+    "schema" : 1
+  },
+  "signature" : "IzUbe2Nqu6p4j0QcvjldVwkgjNJOq+9rGbo3OfpeUvoEs92O2Kt/+EWnn4eswB0MvyTAxyb7sXwHXH4pPkOCBA=="
+}
