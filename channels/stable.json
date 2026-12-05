@@ -2,17 +2,17 @@
   "manifest" : {
     "channel" : "stable",
     "release" : {
-      "build" : 26,
-      "downloadURL" : "https://github.com/leoyaobo-bot/HappyHorse-Releases/releases/download/v0.1.9/NiMa-0.1.9-macos-arm64.dmg",
+      "build" : 28,
+      "downloadURL" : "https://github.com/leoyaobo-bot/HappyHorse-Releases/releases/download/v0.1.10/NiMa-0.1.10-macos-arm64.dmg",
       "minimumBuild" : 18,
       "notes" : {
-        "en" : "Renamed to NiMa with a refreshed icon. Improved the menu and app market, and made third-party app startup more reliable.",
-        "zh-Hans" : "品牌升级为 NiMa，换新图标；优化菜单与应用市场，提升第三方应用启动稳定性。"
+        "en" : "Added a China mirror, managed native windows, and improvements to app permissions and the market.",
+        "zh-Hans" : "新增国内镜像访问，支持原生窗口托管，优化应用授权与市场体验。"
       },
-      "sha256" : "1404a7640daacb5146bad81cc4e977a8a572c395d21858fd1579b9e37e79d93c",
-      "version" : "0.1.9"
+      "sha256" : "2431c9f61c4223664470372bff9542f718541f99e6174b87da45ebf05fc3a0da",
+      "version" : "0.1.10"
     },
     "schema" : 1
   },
-  "signature" : "FhFvE3UGTgVkd8EmVqEehspM4YMKJAZ4vqiZK489LiksdtW/8nQzUvHF/ZAWnU7uMYCaNCUsNuFq1lzm8817DA=="
+  "signature" : "H62jFakIQpSC6C1HkjdiIholXg1u4meVz4YGwatetUgkjCJTwfpc86RXWE0cbC9uhkmC2yFEvjFqsmlbjF+8DA=="
 }
